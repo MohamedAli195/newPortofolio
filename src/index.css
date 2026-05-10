@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0f;
+  --bg2: #111118;
+  --bg3: #16161f;
+  --border: rgba(255,255,255,0.07);
+  --border-hover: rgba(255,255,255,0.15);
+  --title: #f0f0fa;
+  --sub: #8b8ba7;
+  --accent: #6c63ff;
+  --accent2: #a78bfa;
+  --accent3: #38bdf8;
+  --card-glow: rgba(108,99,255,0.08);
+  
+  /* Text colors for Dark Mode */
+  --text-primary: #f0f0fa;
+  --text-secondary: #c4c4d0;
+  --text-tertiary: #8b8ba7;
+  --text-muted: #6b6b7a;
+  
+  /* Card colors for Dark Mode */
+  --card-bg: rgba(255,255,255,0.05);
+  --card-border: rgba(255,255,255,0.1);
+  --card-bg-hover: rgba(255,255,255,0.08);
+  
+  /* Tag colors for Dark Mode */
+  --tag-bg: rgba(108,99,255,0.12);
+  --tag-text: #a78bfa;
+  --tag-border: rgba(108,99,255,0.25);
+}
+
+[data-theme="light"] {
+  --bg: #f7f7fc;
+  --bg2: #ffffff;
+  --bg3: #eeeef6;
+  --border: rgba(0,0,0,0.08);
+  --border-hover: rgba(0,0,0,0.18);
+  --title: #000000;
+  --sub: #000000;
+  --accent: #5b52e0;
+  --accent2: #7c3aed;
+  --accent3: #0284c7;
+  --card-glow: rgba(91,82,224,0.06);
+  
+  /* Text colors for Light Mode */
+  --text-primary: #1a1a2e;
+  --text-secondary: #404054;
+  --text-tertiary: #6b6b82;
+  --text-muted: #999aad;
+  
+  /* Card colors for Light Mode */
+  --card-bg: rgba(255,255,255,0.9);
+  --card-border: rgba(0,0,0,0.08);
+  --card-bg-hover: rgba(255,255,255,0.95);
+  
+  /* Tag colors for Light Mode */
+  --tag-bg: rgba(91,82,224,0.15);
+  --tag-text: #5b52e0;
+  --tag-border: rgba(91,82,224,0.3);
+}
+
+html {
+  background: var(--bg);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Utility classes for theme variables */
+.text-title { color: var(--title); }
+.text-sub { color: var(--sub); }
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-tertiary { color: var(--text-tertiary); }
+.text-muted { color: var(--text-muted); }
+.bg-bg { background: var(--bg); }
+.bg-bg2 { background: var(--bg2); }
+.bg-bg3 { background: var(--bg3); }
+.border-border { border-color: var(--border); }
+.border-border-hover { border-color: var(--border-hover); }
+
+/* Card utility classes */
+.bg-card { background: var(--card-bg); }
+.border-card { border-color: var(--card-border); }
+.hover\:bg-card-hover:hover { background: var(--card-bg-hover); }
+
+/* Tag utility classes */
+.bg-tag { background: var(--tag-bg); }
+.text-tag { color: var(--tag-text); }
+.border-tag { border-color: var(--tag-border); }
+
+body {
+  min-height: 100vh;
+}
+
+[data-theme="light"] header {
+  background: rgba(247,247,252,0.75);
+  border-color: rgba(0,0,0,0.08);
+}
+
+[data-theme="light"] .mobile-menu {
+  background: rgba(247,247,252,0.97);
+}
